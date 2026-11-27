@@ -1,6 +1,3 @@
-Failed to create stream fd: Operation not permitted
-Failed to create stream fd: Operation not permitted
-Failed to create stream fd: Operation not permitted
 # 07 · Quality, Accuracy & Evaluation
 
 Deliverable 4 asks for a **performance/accuracy assessment**. MargDrishti-NHAI measures accuracy at three levels.

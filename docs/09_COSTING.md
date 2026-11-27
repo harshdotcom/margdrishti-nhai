@@ -1,6 +1,3 @@
-Failed to create stream fd: Operation not permitted
-Failed to create stream fd: Operation not permitted
-Failed to create stream fd: Operation not permitted
 # 09 · Costing & Business Case
 
 > All figures are **indicative estimates in INR (Nov 2026)** for planning only. Hardware and cloud prices must be confirmed with GeM / vendor quotes. Salary bands are typical Indian market ranges.

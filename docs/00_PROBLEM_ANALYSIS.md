@@ -1,6 +1,3 @@
-Failed to create stream fd: Operation not permitted
-Failed to create stream fd: Operation not permitted
-Failed to create stream fd: Operation not permitted
 # 00 · Problem Analysis & Requirements Traceability
 
 ## 1. Problem in one paragraph

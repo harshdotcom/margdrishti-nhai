@@ -1,6 +1,3 @@
-Failed to create stream fd: Operation not permitted
-Failed to create stream fd: Operation not permitted
-Failed to create stream fd: Operation not permitted
 """Exploratory spike: reproduces the preliminary findings on the NH-753B sample DPR.
 
 Usage:  python prototype/spikes/nh753b_spike.py [path/to/data/raw]

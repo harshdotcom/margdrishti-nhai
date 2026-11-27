@@ -1,6 +1,3 @@
-Failed to create stream fd: Operation not permitted
-Failed to create stream fd: Operation not permitted
-Failed to create stream fd: Operation not permitted
 # Preliminary Findings: NH-753B Sample DPR
 
 > **MACHINE-GENERATED. FOR OFFICER REVIEW.** Produced by the exploratory spike (`prototype/spikes/nh753b_spike.py`) on 27 Nov 2026. These findings show the approach works. Severity is *proposed*. Each item needs engineering judgement on **which** source is correct.

@@ -1,6 +1,3 @@
-Failed to create stream fd: Operation not permitted
-Failed to create stream fd: Operation not permitted
-Failed to create stream fd: Operation not permitted
 # 04 · AI / ML Pipeline
 
 ## 1. Where AI is used (and where it is not)

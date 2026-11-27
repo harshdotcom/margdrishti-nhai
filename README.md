@@ -1,6 +1,3 @@
-Failed to create stream fd: Operation not permitted
-Failed to create stream fd: Operation not permitted
-Failed to create stream fd: Operation not permitted
 # MargDrishti-NHAI (मार्गदृष्टि)
 ### Evidence-first AI for Detailed Project Report (DPR) appraisal of National Highway projects
 

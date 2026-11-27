@@ -1,6 +1,3 @@
-Failed to create stream fd: Operation not permitted
-Failed to create stream fd: Operation not permitted
-Failed to create stream fd: Operation not permitted
 # 10 · Submission Plan & Scoring Strategy
 
 **Deadline: 07.12.2026, 11:00 AM.** Internal target: submit by **06.12.2026, 10:00 PM**.
